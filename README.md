@@ -61,6 +61,7 @@ LAW V     You cannot be a god, you must be THE GOD
 AI/ML internships · research collaborations · feedback on the fairness app · anyone who's thought seriously about group dynamics and incentives
 
 <p align="center">
+  <a href="https://portfolio-cukien.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-1c1917?style=for-the-badge&logo=vercel&logoColor=fbbf24" alt="Portfolio" /></a>
   <a href="mailto:phongkhiem.waseco@gmail.com"><img src="https://img.shields.io/badge/Email-1c1917?style=for-the-badge&logo=gmail&logoColor=fbbf24" alt="Email" /></a>
   <a href="https://www.linkedin.com/in/nguyen-trung-kien-jack"><img src="https://img.shields.io/badge/LinkedIn-1c1917?style=for-the-badge&logo=linkedin&logoColor=fbbf24" alt="LinkedIn" /></a>
 </p>
